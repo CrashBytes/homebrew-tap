@@ -8,25 +8,28 @@ class Pipemason < Formula
   homepage "https://pipemason.com"
   license :cannot_represent
 
+  depends_on "gitleaks"
+  depends_on "osv-scanner"
+
   on_macos do
     on_arm do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.225/pipemason-darwin-arm64"
-      sha256 "48272a8eb8df55200e17758a2aea3e96870564b520e449eacfcced7b7b80afbc"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.226/pipemason-darwin-arm64"
+      sha256 "a0238b8d3a26cbd33fb679450b19c6e3a4f5115a1c4706a351169c8853472d6e"
     end
     on_intel do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.225/pipemason-darwin-x64"
-      sha256 "29992b5e935867a1b02cf5e3bb8837a7ecdc1abdb09d154f748477ddae3d9700"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.226/pipemason-darwin-x64"
+      sha256 "527c6e3a29cbf83a05b41d47d07bb4a5cbd305379d7c38dc6c37457f0caf8541"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.225/pipemason-linux-arm64"
-      sha256 "c47c3277f20ded5dc1f088a05e8ae08d3614f1e02f406d9bb0f69569527009c5"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.226/pipemason-linux-arm64"
+      sha256 "f1eb4271591e65459d027999b3451c1a1b2dc940fbc0c2342d2cf5cd4ee078b8"
     end
     on_intel do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.225/pipemason-linux-x64"
-      sha256 "fcc781e305a7aa20baebd24f67479cd99969e0234470a15e73c0157928346831"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.226/pipemason-linux-x64"
+      sha256 "7878c4671b6727bd1b3a10fc338a197c1864c3d0c8c5b031986bbee6f360f67c"
     end
   end
 
@@ -57,6 +60,17 @@ class Pipemason < Formula
 
       Docs: https://pipemason.com/onboarding
       Dashboard: https://pipemason.com/dashboard
+
+      Security sign-off scanners:
+        gitleaks and osv-scanner were installed with pipemason.
+        semgrep and checkov are optional scanners for the security sign-off.
+        Add them with:
+             pipx install semgrep checkov
+        or, as the alternative:
+             brew install semgrep checkov
+        Homebrew may print link warnings for semgrep's Python dependencies.
+        They are harmless when this command works:
+             semgrep --version
     CAVEATS
   end
 
