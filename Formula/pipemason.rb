@@ -13,23 +13,23 @@ class Pipemason < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.252/pipemason-darwin-arm64"
-      sha256 "3ba770f9a72326124388601ae0927f85bd42d6e63120c72edc9969eeebf8c828"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.253/pipemason-darwin-arm64"
+      sha256 "0f3bcf20ee806eb2a324d3c34300e3f0edc01385e533d3b2ca1d2b8393b50fde"
     end
     on_intel do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.252/pipemason-darwin-x64"
-      sha256 "90b10942ec4f87768c14386386c3740472429d3325824a23976c2a645b17ce01"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.253/pipemason-darwin-x64"
+      sha256 "9de8841fac05c6c0dfc853a807c3b98cbaba91a0303991d7be9b508490d1d0aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.252/pipemason-linux-arm64"
-      sha256 "bc35a3c886090b6ddefdab929b2ae9e40f89d751442f4245637022863341e047"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.253/pipemason-linux-arm64"
+      sha256 "61aa10a9eadb180797ffeb2227ec274461473cfa6df1619220d11144ce8a803b"
     end
     on_intel do
-      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.252/pipemason-linux-x64"
-      sha256 "d9f97fee30635c35986a46bed9d540df3aea024e21888c76a8f2b76cb5fee461"
+      url "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.253/pipemason-linux-x64"
+      sha256 "9cc7c3e3c9c26cb2207aec1424eee1b963e1112c4c8852263ea975a22beda5fd"
     end
   end
 
